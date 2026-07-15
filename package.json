@@ -1,0 +1,15 @@
+{
+  "name": "ai-api-streaming-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stream": "node examples/node/streaming.mjs",
+    "check": "node --check examples/node/streaming.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0"
+  }
+}
+
